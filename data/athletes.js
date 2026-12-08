@@ -22,7 +22,7 @@ export const athletes = [
       "Future Clydesdale Running",
     ],
     currentFocus: "Training to qualify for the 2028 US Olympic Trials.",
-    targetRace: "12/6 CIM Marathon — Goal: 2:15:59",
+    targetRace: "2026 CIM Marathon — 2:14:16, 40th place",
     social: {
       instagram: "https://www.instagram.com/liamtilton/?hl=en",
       strava: "https://www.strava.com/athletes/57626498",
@@ -33,12 +33,12 @@ export const athletes = [
       ["5,000m", "14:07"],
       ["10,000m", "29:51"],
       ["Half Marathon", "1:06:05"],
-      ["Marathon", "2:17:09"],
+      ["Marathon", "2:14:16"],
     ],
     featuredMarks: [
       ["5,000m", "14:07"],
       ["10,000m", "29:51"],
-      ["Marathon", "2:17:09"],
+      ["Marathon", "2:14:16"],
     ],
   },
   {
