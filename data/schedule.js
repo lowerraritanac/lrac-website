@@ -35,8 +35,11 @@ export const races = [
     athletes: ["Liam Tilton"],
     athleteSlugs: ["liam-tilton"],
     discipline: "Marathon",
-    status: "Upcoming",
-    result: "",
+    status: "Completed",
+    result: "2:14:16 — 40th",
+    results: [
+      { athleteSlug: "liam-tilton", time: "2:14:16", place: "40th" },
+    ],
   },
 
   {
