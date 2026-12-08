@@ -27,22 +27,20 @@ export const weeklyMileage = [
   { weekEnding: "2026-11-08", miles: 126 },
   { weekEnding: "2026-11-15", miles: 96 },
   { weekEnding: "2026-11-22", miles: 115 },
+  { weekEnding: "2026-12-06", miles: 86 },
 ];
 
-export const plannedMileage = [
-  { weekEnding: "2026-11-29", miles: 85 },
-  { weekEnding: "2026-12-06", miles: 70 },
-].map((week) => ({ ...week, hours: week.miles / estimatedAverageMph, hoursEstimated: true }));
+export const plannedMileage = [];
 
 export const latestWeek = {
-  label: "Week of November 16",
-  weekEnding: "2026-11-22",
-  totalMiles: 115,
+  label: "Week of December 6",
+  weekEnding: "2026-12-06",
+  totalMiles: 86,
   dailyMiles: [],
 };
 
 export const trainingDataSource = {
   name: "Strava export & weekly recaps",
   hoursEstimateNote: "",
-  through: "2026-11-22",
+  through: "2026-12-06",
 };
